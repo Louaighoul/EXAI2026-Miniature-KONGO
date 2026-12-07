@@ -1,0 +1,26 @@
+{
+  "team": "KONGO",
+  "bytes": 1287831,
+  "n_positions": 4096,
+  "agreement": 0.60888671875,
+  "top3_agreement": 0.87109375,
+  "kl": 0.5503906011581421,
+  "n_specific": 0,
+  "specific_agreement": null,
+  "sweep_agreement": 0.6102701822916666,
+  "sweep_by_elo": {
+    "1800": 0.64404296875,
+    "2200": 0.610595703125,
+    "2600": 0.576171875
+  },
+  "n_puzzles": 512,
+  "puzzle_accuracy": 0.580078125,
+  "mate1_accuracy": null,
+  "puzzle_retention": 0.580078125,
+  "n_mate1": 0,
+  "mate_ratio": null,
+  "puzzle_agreement": 0.580078125,
+  "quality": 0.6779458711834702,
+  "size_mb": 1.287831,
+  "score": 0.7100325392121299
+}

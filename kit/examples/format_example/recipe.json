@@ -1,0 +1,1 @@
+{"seed": 1, "batch_size": 64, "steps": 4, "checkpoint_every": 2, "params": {}}

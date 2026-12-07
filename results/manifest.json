@@ -1,0 +1,25 @@
+{
+  "team": "KONGO",
+  "target_sha256": "f229ecaa0648f07b5e5008f8a66a1f52c5a39f78397401f765233711d5d93afa",
+  "pool_sha256": "2c08fe6d4616edc2e28f434095c55449eef9a0c000129ed5843ed2cfcf234c55",
+  "recipe": {
+    "seed": 7,
+    "batch_size": 512,
+    "steps": 1280,
+    "checkpoint_every": 40,
+    "params": {
+      "total_steps": 1280,
+      "lr": 0.001,
+      "bits": 4,
+      "r_qkv": 32,
+      "r_out": 20,
+      "r_fc1": 32,
+      "r_fc2": 32,
+      "r_g1": 12,
+      "r_g2": 12,
+      "r_tmpl": 24,
+      "r_pol": 64
+    }
+  },
+  "entry": "submission.py"
+}

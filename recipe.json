@@ -1,0 +1,1 @@
+{"seed": 7, "batch_size": 512, "steps": 1280, "checkpoint_every": 40, "params": {"total_steps": 1280, "lr": 0.001, "bits": 4, "r_qkv": 32, "r_out": 20, "r_fc1": 32, "r_fc2": 32, "r_g1": 12, "r_g2": 12, "r_tmpl": 24, "r_pol": 64}}

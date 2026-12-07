@@ -1,0 +1,22 @@
+{
+ "compression_rel_tol": 0.0001,
+ "segment_tol": 0.02,
+ "max_loss_gap": 0.001,
+ "n_segments": 3,
+ "final_abs_tol": 1e-06,
+ "max_code_bytes": 200000,
+ "decode_seconds": 300.0,
+ "max_positions": 25000000,
+ "max_seconds_per_1k_positions": null,
+ "max_intervals": 64,
+ "compress_seconds": 300.0,
+ "max_calib_positions": 131072,
+ "trainer_init_seconds": 120.0,
+ "state_seconds": 60.0,
+ "export_seconds": 300.0,
+ "max_step_ratio": 20.0,
+ "max_tensor_step_ratio": 100.0,
+ "max_tensor_segment_ratio": 0.5,
+ "behaviour_positions": 8192,
+ "max_behaviour_diff": 0.003
+}
